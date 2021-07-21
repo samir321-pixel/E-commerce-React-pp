@@ -4,7 +4,10 @@ import { ShoppingCart } from '@material-ui/icons';
 import { mergeClasses } from '@material-ui/styles';
 import logo from '../../assets/Ecommerce-Download-PNG.png';
 
+import useStyles from './style'
+
 const Navbar = () => {
+    const classes=useStyles();
     return (
         <>
             <AppBar position="fixed" className={classes.appBar} color="inherit">
@@ -19,9 +22,7 @@ const Navbar = () => {
                     <IconButton aria-label="Show cart Items" color="inherit">
                         <Badge badgeContent={2} color="secondary">
                             <ShoppingCart />
-
                         </Badge>
-
                     </IconButton>
                 </div>
             </AppBar>
